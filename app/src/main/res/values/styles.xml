@@ -1,9 +1,7 @@
 
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-
         <item name="colorPrimary">#171717</item>
         <item name="colorPrimaryVariant">#000000</item>
         <item name="colorSecondary">#FFFFFF</item>
@@ -11,7 +9,5 @@
         <item name="android:navigationBarColor">#101114</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowBackground">#101114</item>
-
     </style>
-
 </resources>
